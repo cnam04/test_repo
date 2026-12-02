@@ -6,7 +6,7 @@ import os
 import random
 from decimal import Decimal
 
-SCENARIOS = int(os.environ.get("JOB_SCENARIOS", "100"))
+SCENARIOS = int(os.environ.get("JOB_SCENARIOS", "10000"))
 if SCENARIOS < 1:
     raise ValueError("JOB_SCENARIOS must be a positive integer")
 
